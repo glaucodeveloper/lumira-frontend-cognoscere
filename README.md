@@ -13,7 +13,7 @@ npm install
 npm run dev
 ```
 
-Abra o endereço impresso pelo Vite para ver a apresentação. Escolha uma tela e uma parte, altere estados ou fixtures e use **Compartilhar esta parte** para copiar seu link navegável. Para abrir a plataforma, acrescente `?presentation=application` ao endereço e entre como professor, aluno ou administração. A demonstração usa dados locais em memória.
+Abra o endereço impresso pelo Vite para ver a página de apresentação e selecione **Explorar a demonstração**. No laboratório, escolha uma tela e uma parte, altere estados ou fixtures e use **Compartilhar esta parte** para copiar seu link navegável. Para abrir a plataforma, acrescente `?presentation=application` ao endereço e entre como professor, aluno ou administração. A demonstração usa dados locais em memória.
 
 ```sh
 npm run check  # verificação TypeScript estrita e testes
@@ -35,7 +35,7 @@ O chat de **Projetos em andamento** conversa sobre a ficha atual. Alterações d
 
 ## Programa principal
 
-`index.html` carrega `src/componenting-demo-lab.ts`. Seu `programGenerator()` ordena a montagem e entrega o `LumiraSystem` no primeiro `yield`. Sem parâmetro, o generator cria a página stateful do laboratório e a injeta como renderer completo no `program()`; assim, `program()` fornece somente a API de operações e não substitui a ordem visual do laboratório. `?presentation=application` reserva `program()` para montar a plataforma inteira, com seus eventos. `?mode=worker` seleciona o gateway Workers nesse modo. O sistema não é publicado em `window`. `src/main.ts` apenas reexporta o mesmo generator e sistema.
+`index.html` apresenta o Lumira, e `src/site-entry.ts` carrega `src/componenting-demo-lab.ts` ao abrir o laboratório ou a aplicação. Seu `programGenerator()` ordena a montagem e entrega o `LumiraSystem` no primeiro `yield`. Sem parâmetro, o generator cria a página stateful do laboratório e a injeta como renderer completo no `program()`; assim, `program()` fornece somente a API de operações e não substitui a ordem visual do laboratório. `?presentation=application` reserva `program()` para montar a plataforma inteira, com seus eventos. `?mode=worker` seleciona o gateway Workers nesse modo. O sistema não é publicado em `window`. `src/main.ts` apenas reexporta o mesmo generator e sistema.
 
 ```ts
 const system = program({ mount, mode: 'demo' });
