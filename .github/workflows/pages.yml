@@ -28,7 +28,7 @@ jobs:
       - name: Verificar tipos
         run: npm run typecheck
       - name: Gerar apresentação estática
-        run: npx vite build
+        run: npx vite build --mode github-pages
       - name: Preparar GitHub Pages
         uses: actions/configure-pages@v5
       - name: Enviar artefato do site

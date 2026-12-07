@@ -70,7 +70,7 @@ O inventário das telas prioritárias — acesso, perfis de professor/aluno e so
 
 ## Limites da demonstração
 
-O gateway padrão mantém dados apenas em memória. A página pública chama o Cognoscere Forge local pelo túnel Ngrok. A entrada valida um PAT GitHub que lista `glaucodeveloper/lumira-frontend-cognoscere`, repositório desta página, além da chave local do Port Router. Um PAT fine-grained deve incluir esse repositório com permissão `Metadata: read`; não precisa ler Actions secrets nem Contents. O Forge usa sua credencial local. GitHub Pages e seus arquivos continuam públicos. `?mode=worker` seleciona o contrato HTTP proposto, que depende de uma API Workers implantada.
+O gateway padrão mantém dados em memória. No GitHub Pages, a apresentação abre diretamente para navegação pública. A inicialização protegida continua disponível nas outras compilações e autentica o Cognoscere Forge com o PAT do repositório e a chave do Port Router. `?presentation=application&mode=worker` seleciona o contrato HTTP proposto, que depende de uma API Workers implantada.
 
 A referência Lumira menciona um coeficiente idade/série, mas não define a fórmula. O projeto mostra idade e série como contexto e mantém o coeficiente pendente de política institucional; não atribui nível escolar automaticamente. A sondagem continua exigindo revisão docente.
 

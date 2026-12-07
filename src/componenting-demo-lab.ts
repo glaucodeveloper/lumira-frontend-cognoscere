@@ -978,8 +978,9 @@ export function* programGenerator(
       screens: referenceScreenSpecs,
       fixtures: initialComponentData,
     });
-    const protectedDemo = protectDemoWithServiceAuthentication(demoPage);
-    renderView = () => protectedDemo;
+    const publicPresentation = import.meta.env?.MODE === 'github-pages';
+    const presentation = publicPresentation ? demoPage : protectDemoWithServiceAuthentication(demoPage);
+    renderView = () => presentation;
   }
 
   // O system API continua disponível, mas no demo toda renderização usa a
