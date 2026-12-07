@@ -112,3 +112,14 @@
   .lm-ai-study { padding: 16px; }
   .lm-ai-diagram { padding: 10px; }
 }
+
+.lm-metis { background: var(--lm-brand-strong); color: white; padding-block: clamp(38px,6vw,76px); }
+.lm-metis-layout { display: grid; grid-template-columns: minmax(0, .83fr) minmax(0, 1.17fr); gap: clamp(25px, 6vw, 92px); }
+.lm-metis h2 { font: 400 clamp(42px, 5.5vw, 76px)/1 var(--lm-font-editorial); letter-spacing: -.05em; margin-bottom: 20px; }
+.lm-metis p, .lm-metis dd { color: #dbe7f1; font-size: 16px; line-height: 1.65; }
+.lm-metis a { display: inline-block; color: white; font-weight: 700; text-decoration: underline; text-underline-offset: 5px; padding-block: 7px; }
+.lm-metis-stages { margin: 0; }
+.lm-metis-stages > div { border-top: 1px solid #a8bed066; padding: 13px 0 15px; }
+.lm-metis-stages dt { color: #b8f5ed; font-weight: 750; font-size: 18px; }
+.lm-metis-stages dd { margin: 5px 0 0; }
+@media (max-width: 760px) { .lm-metis-layout { grid-template-columns: 1fr; } }
