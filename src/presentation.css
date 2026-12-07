@@ -1,3 +1,5 @@
+@import '@fontsource-variable/manrope/index.css';
+@import '@fontsource-variable/newsreader/index.css';
 @import './design-tokens.css';
 
 #presentation {
@@ -123,3 +125,55 @@
 .lm-metis-stages dt { color: #b8f5ed; font-weight: 750; font-size: 18px; }
 .lm-metis-stages dd { margin: 5px 0 0; }
 @media (max-width: 760px) { .lm-metis-layout { grid-template-columns: 1fr; } }
+
+#presentation {
+  --intro-display: "Newsreader Variable", var(--lm-font-editorial);
+  --intro-ui: "Manrope Variable", var(--lm-font-ui);
+  font-family: var(--intro-ui);
+}
+.lm-intro-copy h1, .lm-intro-essay h2, .lm-ai-heading h2, .lm-ai-study-copy h3, .lm-metis h2 {
+  font-family: var(--intro-display);
+  font-weight: 460;
+  letter-spacing: -.035em;
+}
+.lm-intro-copy h1 { font-size: clamp(48px, 7vw, 96px); }
+.lm-intro-copy > .lm-intro-subtitle { color: var(--lm-brand-strong); font-weight: 760; }
+.lm-intro-photo { border: 1px solid var(--lm-outline); box-shadow: 0 14px 38px #092d591f; }
+.lm-intro-journey, .lm-intro-section, .lm-metis { position: relative; isolation: isolate; overflow: clip; }
+.lm-intro-journey::before, .lm-intro-section::before, .lm-metis::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  pointer-events: none;
+  background: repeating-radial-gradient(ellipse at var(--contour-origin, 109% 7%), transparent 0 18px, currentColor 19px 20px, transparent 21px 34px);
+  color: var(--contour-ink, #527697);
+  opacity: .19;
+  mask-image: linear-gradient(270deg, #000, transparent 43%);
+}
+#fluxo::before, #cursos::before {
+  --contour-origin: -12% 5%;
+  mask-image: linear-gradient(90deg, #000, transparent 38%);
+}
+.lm-metis, .lm-ai-section { --contour-ink: #a4d9e0; }
+.lm-metis::before { --contour-origin: 116% 115%; opacity: .25; }
+.lm-ai-section::before { --contour-origin: 115% 0%; opacity: .29; }
+.lm-ai-heading h2, .lm-metis h2 { color: #f6fbff; }
+.lm-intro-essay h2 { margin-bottom: 22px; }
+.lm-intro-essay h3 { font-weight: 780; }
+.lm-intro-essay p { line-height: 1.75; }
+.lm-diagram, .lm-ai-study {
+  border: 1px solid var(--lm-outline);
+  box-shadow: 0 1px 0 #ffffff8a inset, 0 12px 32px #092d5910;
+}
+.lm-ai-study { border-color: #c3d2e0; }
+.lm-ai-diagram { outline: 1px solid #ffffff; outline-offset: -4px; }
+.lm-ai-diagram figcaption { color: var(--lm-brand-strong); }
+#acoes .lm-intro-actions li { border-color: var(--lm-outline); }
+@media (max-width: 760px) {
+  .lm-intro-journey::before, .lm-intro-section::before, .lm-metis::before {
+    opacity: .11;
+    mask-image: linear-gradient(220deg, #000, transparent 44%);
+  }
+  .lm-intro-copy h1 { font-size: clamp(47px, 11vw, 72px); }
+}
