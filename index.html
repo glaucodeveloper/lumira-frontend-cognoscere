@@ -14,7 +14,7 @@
   <div id="presentation">
     <header class="lm-intro-header lm-intro-width">
       <a class="lm-intro-brand" href="./" aria-label="Lumira, página inicial"><span aria-hidden="true">L</span>Lumira</a>
-      <nav aria-label="Apresentação"><a href="#percurso">Sobre o projeto</a></nav>
+      <nav aria-label="Apresentação"><a href="#percurso">Fundamentos</a><a href="#fluxo">Percurso</a><a href="#estrutura">Estrutura</a><a href="#acoes">Ações de design</a></nav>
     </header>
     <main>
       <section class="lm-intro-hero lm-intro-width" aria-labelledby="intro-title">
@@ -29,7 +29,7 @@
         </figure>
       </section>
       <section id="percurso" class="lm-intro-journey" aria-labelledby="journey-title">
-        <article class="lm-intro-width lm-intro-essay">
+        <div class="lm-intro-width lm-intro-essay">
           <h2 id="journey-title">Do objetivo de aprendizagem à devolutiva</h2>
           <p>Uma resposta escolar registra um resultado, mas pode deixar de fora o caminho que levou até ele. Dois estudantes podem chegar à mesma conclusão por razões diferentes. Também é possível que uma resposta parcial revele uma interpretação relevante para a próxima aula. O Lumira parte desse problema: como reunir a proposta do professor, o que o estudante produziu e os critérios de leitura da resposta para que o registro ajude a decidir o próximo passo?</p>
 
@@ -37,12 +37,52 @@
           <p>A Base Nacional Comum Curricular descreve a competência como mobilização de conhecimentos, habilidades, atitudes e valores diante de demandas complexas. Uma implicação para o desenho da atividade é explicitar qual ação se espera do estudante. Se o objetivo é justificar uma interpretação, a proposta precisa pedir uma justificativa e oferecer material que o estudante possa usar para sustentá-la. <a href="https://basenacionalcomum.mec.gov.br/images/BNCC_20dez_site.pdf#page=10">Base Nacional Comum Curricular, p. 8</a>.</p>
           <p>Na formulação de Paul Black e Dylan Wiliam, uma prática tem caráter formativo quando a evidência produzida informa decisões sobre o ensino e a aprendizagem. Para o Lumira, isso fundamenta a ligação entre tarefa, resposta e devolutiva. O critério orienta a leitura da resposta, e a devolutiva indica uma ação que o estudante pode realizar em seguida. <a href="https://doi.org/10.1007/s11092-008-9068-5">Black e Wiliam, 2009</a>.</p>
 
-          <h3>Como a proposta toma forma no projeto</h3>
+        </div>
+      </section>
+      <section id="fluxo" class="lm-intro-section" aria-labelledby="fluxo-title">
+        <div class="lm-intro-width lm-intro-essay">
+          <h2 id="fluxo-title">O percurso de uma atividade</h2>
           <p>O percurso começa no planejamento. O professor explicita o que deseja observar e escolhe uma situação em que essa ação faça sentido. Na atividade, o estudante registra uma resposta ou produção. A leitura desse registro depende do contexto da tarefa e do critério empregado. Essa relação permite discutir o que a resposta demonstra, onde está a lacuna e qual orientação ajuda a avançar.</p>
+        </div>
+        <figure class="lm-intro-width lm-diagram">
+          <figcaption>Fluxo do objetivo à devolutiva</figcaption>
+          <ol class="lm-flow-nodes">
+            <li><strong>Objetivo</strong><span>Definir o que observar</span></li>
+            <li><strong>Atividade</strong><span>Propor uma situação</span></li>
+            <li><strong>Resposta</strong><span>Registrar o raciocínio</span></li>
+            <li><strong>Evidência</strong><span>Interpretar pelo critério</span></li>
+            <li><strong>Devolutiva</strong><span>Orientar o próximo passo</span></li>
+          </ol>
+        </figure>
+        <div class="lm-intro-width lm-intro-essay lm-intro-example">
+          <h3>Exemplo em artes visuais</h3>
           <p>Em uma atividade de artes visuais, por exemplo, duas gravuras oferecem pistas sobre como uma figura se destaca do fundo. Uma pergunta pode pedir que o estudante antecipe o que aconteceria se uma faixa clara fosse escurecida. Se ele prevê que a figura perderá destaque, a devolutiva pode pedir que explique como a faixa separava o contorno do fundo. A intervenção retoma o raciocínio registrado e aponta a relação que ainda precisa ser desenvolvida.</p>
 
-          <h3>Elementos do desenvolvimento atual</h3>
+        </div>
+      </section>
+      <section id="estrutura" class="lm-intro-section lm-intro-section-tinted" aria-labelledby="estrutura-title">
+        <div class="lm-intro-width lm-intro-essay">
+          <h2 id="estrutura-title">Elementos do desenvolvimento atual</h2>
           <p>O protótipo reúne os elementos abaixo em telas navegáveis, com dados fictícios. As interações permitem examinar como essas partes se relacionam. A eficácia pedagógica exigiria avaliação em contexto real de ensino.</p>
+        </div>
+        <figure class="lm-intro-width lm-diagram">
+          <figcaption>Mapa dos espaços do protótipo</figcaption>
+          <div class="lm-map">
+            <div class="lm-map-root"><strong>Protótipo Lumira</strong></div>
+            <div class="lm-map-branches">
+              <section aria-labelledby="map-pedagogico">
+                <h3 id="map-pedagogico">Percurso pedagógico</h3>
+                <ul><li>Planejamento docente</li><li>Atividade e resposta</li><li>Critério e devolutiva</li></ul>
+              </section>
+              <section aria-labelledby="map-social">
+                <h3 id="map-social">Espaço de participação</h3>
+                <ul><li>Perfis e projetos</li><li>Comunidade escolar</li></ul>
+              </section>
+            </div>
+            <div class="lm-map-lab"><strong>Laboratório de apresentação</strong><span>Permite inspecionar telas, partes e estados dos dois espaços.</span></div>
+          </div>
+        </figure>
+        <div class="lm-intro-width lm-intro-essay">
           <dl class="lm-intro-elements">
             <dt>Objetivo e planejamento docente</dt>
             <dd>O professor relaciona competências, observações da turma e propostas de atividade. Projetos organizam objetivos e marcos de trabalho. O planejamento fornece o contexto para interpretar o que o estudante produz.</dd>
@@ -62,16 +102,20 @@
           </ul>
           <p><a href="https://github.com/glaucodeveloper/lumira-frontend-cognoscere/blob/main/docs/APRESENTACAO_PUBLICA.md">Roteiro das telas e interações do projeto</a></p>
 
-          <h3>Próximas ações e indicações de design</h3>
+        </div>
+      </section>
+      <section id="acoes" class="lm-intro-section" aria-labelledby="acoes-title">
+        <div class="lm-intro-width lm-intro-essay">
+          <h2 id="acoes-title">Próximas ações e indicações de design</h2>
           <p>As ações abaixo propõem como avançar a partir do que o protótipo já apresenta. Cada indicação de design responde a uma dificuldade observável no percurso.</p>
           <ol class="lm-intro-actions">
-            <li><strong>Percorrer uma atividade completa.</strong> Selecionar uma competência, formular uma tarefa, registrar uma resposta parcial e produzir a devolutiva. <strong>Indicação de design.</strong> Manter o objetivo, a proposta e o estado da resposta identificáveis nas mudanças de tela. Verificar se professor e estudante conseguem retomar o ponto em que pararam.</li>
-            <li><strong>Revisar a leitura das evidências.</strong> Comparar respostas completas e parciais usando o mesmo critério. <strong>Indicação de design.</strong> Aproximar o trecho da resposta, o critério aplicado e a orientação na mesma vista. Dar destaque ao próximo passo e verificar se o estudante consegue dizer o que precisa desenvolver.</li>
-            <li><strong>Testar a passagem do espaço pedagógico para a comunidade.</strong> Selecionar uma produção, conferir o público e revisar a prévia antes de compartilhar. <strong>Indicação de design.</strong> Exibir a visibilidade junto à ação de publicação e mostrar quais informações serão incluídas na postagem.</li>
-            <li><strong>Revisar os estados que interrompem o percurso.</strong> Exercitar ausência de conteúdo, falha e acesso restrito no laboratório. <strong>Indicação de design.</strong> Explicar o estado no ponto em que ele ocorre e apresentar uma ação compatível, como tentar novamente ou voltar à atividade.</li>
+            <li><h3>Percorrer uma atividade completa</h3><p>Selecionar uma competência, formular uma tarefa, registrar uma resposta parcial e produzir a devolutiva.</p><p><strong>Indicação de design.</strong> Manter o objetivo, a proposta e o estado da resposta identificáveis nas mudanças de tela. Verificar se professor e estudante conseguem retomar o ponto em que pararam.</p></li>
+            <li><h3>Revisar a leitura das evidências</h3><p>Comparar respostas completas e parciais usando o mesmo critério.</p><p><strong>Indicação de design.</strong> Aproximar o trecho da resposta, o critério aplicado e a orientação na mesma vista. Dar destaque ao próximo passo e verificar se o estudante consegue dizer o que precisa desenvolver.</p></li>
+            <li><h3>Testar a passagem do espaço pedagógico para a comunidade</h3><p>Selecionar uma produção, conferir o público e revisar a prévia antes de compartilhar.</p><p><strong>Indicação de design.</strong> Exibir a visibilidade junto à ação de publicação e mostrar quais informações serão incluídas na postagem.</p></li>
+            <li><h3>Revisar os estados que interrompem o percurso</h3><p>Exercitar ausência de conteúdo, falha e acesso restrito no laboratório.</p><p><strong>Indicação de design.</strong> Explicar o estado no ponto em que ele ocorre e apresentar uma ação compatível, como tentar novamente ou voltar à atividade.</p></li>
           </ol>
           <p>A prioridade é testar uma atividade de ponta a ponta. Se a devolutiva perder a ligação com o objetivo ou com a resposta, o próximo ciclo de design começa na passagem em que essa ligação se perdeu.</p>
-        </article>
+        </div>
       </section>
     </main>
     <footer class="lm-intro-footer lm-intro-width"><span>Lumira</span><a href="https://github.com/glaucodeveloper/lumira-frontend-cognoscere">Código no GitHub <span aria-hidden="true">↗</span></a></footer>
