@@ -81,3 +81,34 @@
   .lm-intro-header nav { width: 100%; column-gap: 15px; font-size: 13px; }
   .lm-intro-header nav a { padding-block: 8px; }
 }
+.lm-intro-header { min-height: 74px; }
+.lm-intro-header nav { gap: 4px 22px; }
+.lm-intro-hero { gap: clamp(28px, 4vw, 64px); padding-block: clamp(38px, 5.8vw, 82px); }
+.lm-intro-copy h1 { margin-bottom: 14px; }
+.lm-intro-copy > .lm-intro-subtitle { margin-bottom: 18px; font-weight: 750; color: var(--lm-brand-strong); font-size: clamp(18px, 2vw, 25px); }
+.lm-intro-hero-actions { display: flex; align-items: center; flex-wrap: wrap; gap: 12px 23px; }
+.lm-intro-demo-button { padding-block: 10px; text-decoration: underline; text-underline-offset: 4px; font-weight: 700; }
+.lm-intro-photo { aspect-ratio: 1.36; border-radius: var(--lm-radius-md); }
+.lm-intro-journey, .lm-intro-section { scroll-margin-top: 14px; }
+.lm-ai-section { background: var(--lm-brand-strong); color: white; }
+.lm-ai-heading { display: grid; grid-template-columns: 1fr 1fr; align-items: start; gap: clamp(24px, 4vw, 65px); margin-bottom: 34px; }
+.lm-ai-heading h2 { font: 400 clamp(37px, 5vw, 69px)/1.02 var(--lm-font-editorial); letter-spacing: -.045em; margin: 0; }
+.lm-ai-heading p { max-width: 54ch; color: #dce8f2; font-size: 17px; margin: 3px 0 0; }
+.lm-ai-studies { display: grid; gap: 19px; }
+.lm-ai-study { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(22px, 4vw, 52px); align-items: center; padding: clamp(22px, 4vw, 45px); background: var(--lm-surface); color: var(--lm-ink-strong); border-radius: var(--lm-radius-md); }
+.lm-ai-study-copy h3 { font: 400 clamp(28px, 3vw, 43px)/1.08 var(--lm-font-editorial); letter-spacing: -.035em; margin-bottom: 16px; }
+.lm-ai-study-copy p { color: #40566a; font-size: 16px; margin-bottom: 14px; }
+.lm-ai-study-copy p:last-child { margin-bottom: 0; }
+.lm-ai-reference a { color: var(--lm-brand); font-weight: 700; text-decoration: underline; text-underline-offset: 4px; }
+.lm-ai-diagram { min-width: 0; margin: 0; padding: clamp(12px, 2vw, 23px); background: var(--lm-surface-soft); border: 1px solid var(--lm-line); border-radius: var(--lm-radius-sm); }
+.lm-ai-diagram figcaption { padding-bottom: 10px; margin-bottom: 10px; border-bottom: 1px solid var(--lm-line); font-weight: 750; }
+.lm-ai-diagram-canvas svg { display: block; width: 100%; height: auto; margin-inline: auto; }
+.lm-ai-diagram-fallback { padding-inline-start: 1.4em; color: #40566a; line-height: 1.65; }
+@media (max-width: 850px) {
+  .lm-ai-heading, .lm-ai-study { grid-template-columns: 1fr; }
+}
+@media (max-width: 650px) {
+  .lm-intro-header nav { gap: 0 13px; }
+  .lm-ai-study { padding: 16px; }
+  .lm-ai-diagram { padding: 10px; }
+}

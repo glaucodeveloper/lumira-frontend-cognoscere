@@ -14,14 +14,14 @@
   <div id="presentation">
     <header class="lm-intro-header lm-intro-width">
       <a class="lm-intro-brand" href="./" aria-label="Lumira, página inicial"><span aria-hidden="true">L</span>Lumira</a>
-      <nav aria-label="Apresentação"><a href="#percurso">O que é</a><a href="#recursos">Recursos</a><a href="#cursos">Cursos</a><a href="#estrutura">Protótipo</a><a href="#acoes">Ações de design</a></nav>
+      <nav aria-label="Apresentação"><a href="#percurso">O que é</a><a href="#bncc-ia">BNCC e IA</a><a href="#recursos">Recursos</a><a href="#cursos">Cursos</a><a href="#estrutura">Protótipo</a><a href="#acoes">Ações de design</a></nav>
     </header>
     <main>
       <section class="lm-intro-hero lm-intro-width" aria-labelledby="intro-title">
         <div class="lm-intro-copy">
-          <h1 id="intro-title">Projeto Lumira</h1>
+          <h1 id="intro-title">Projeto Lumira</h1><p class="lm-intro-subtitle">Currículo, evidência e prática docente</p>
           <p>O Lumira é um projeto de plataforma educacional que relaciona planejamento docente, atividades dos estudantes e registros de aprendizagem. O projeto investiga como esses registros podem ajudar a acompanhar o raciocínio do estudante e orientar a devolutiva do professor.</p>
-          <a class="lm-intro-button" href="?presentation=demo">Abrir demonstração <span aria-hidden="true">→</span></a>
+          <div class="lm-intro-hero-actions"><a class="lm-intro-button" href="#bncc-ia">Ler sobre BNCC e IA <span aria-hidden="true">↓</span></a><a class="lm-intro-demo-button" href="?presentation=demo">Abrir demonstração <span aria-hidden="true">↗</span></a></div>
           <p class="lm-intro-note">A demonstração usa dados fictícios para apresentar as telas e suas interações.</p>
         </div>
         <figure class="lm-intro-photo">
@@ -65,6 +65,87 @@
 
         </div>
       </section>
+      <section id="bncc-ia" class="lm-intro-section lm-ai-section" aria-labelledby="bncc-ia-title">
+        <div class="lm-intro-width lm-ai-heading">
+          <h2 id="bncc-ia-title">Da BNCC à prática com IA</h2>
+          <p>A habilidade curricular orienta o que a atividade precisa tornar observável. A IA recebe instruções específicas para criar a tarefa ou interpretar uma resposta. O parecer devolve ao professor uma evidência a examinar e uma decisão a tomar.</p>
+        </div>
+        <div class="lm-intro-width lm-ai-studies">
+          <section class="lm-ai-study" aria-labelledby="bncc-model-title">
+            <div class="lm-ai-study-copy">
+              <h3 id="bncc-model-title">Como definir uma competência aplicada</h3>
+              <p>O professor parte do enunciado da habilidade e recorta o objeto, a operação e as condições de aplicação. Uma competência aplicada pode reunir mais de uma habilidade, desde que cada critério indique qual ação será observada e em que produção ela poderá aparecer.</p>
+              <p>Na EF69AR01, o recorte de análise visual liga recurso e efeito. Para observar essa relação, a resposta deve identificar um elemento da obra, explicar sua função e justificar uma interpretação. Uma atividade pode cobrir várias habilidades. A evidência depende do que cada questão realmente pede e do que o aluno produz.</p>
+            </div>
+            <figure class="lm-ai-diagram" data-mermaid>
+              <figcaption>Do currículo ao critério</figcaption>
+              <div class="lm-ai-diagram-canvas" data-diagram-output></div>
+              <ol class="lm-ai-diagram-fallback"><li>Selecionar o enunciado BNCC.</li><li>Definir objeto, operação e contexto.</li><li>Formular a competência aplicada.</li><li>Definir critério e evidência observável.</li><li>Relacionar questão, critério e habilidade.</li></ol>
+              <script type="text/plain" data-diagram-source>
+flowchart TB
+  accTitle: Do currículo ao critério
+  accDescr: O enunciado curricular orienta a competência aplicada e cada questão é associada a um critério observável.
+  A["Enunciado da habilidade BNCC"] --> B["Objeto, operação e contexto"]
+  B --> C["Competência aplicada"]
+  C --> D["Critério e evidência esperada"]
+  D --> E["Questão associada ao critério"]
+              </script>
+            </figure>
+          </section>
+
+          <section class="lm-ai-study" aria-labelledby="llm-generation-title">
+            <div class="lm-ai-study-copy">
+              <h3 id="llm-generation-title">Como o Metis cria texto e questões</h3>
+              <p>No Laboratório de leitura, a geração do texto recebe o enunciado BNCC, a compreensão do texto-base e as orientações de composição, idade e formato. A escrita passa por abertura, desenvolvimento e fechamento. O modelo recebe o contexto anterior para manter a continuidade e revisa cada trecho com a compreensão do texto-base.</p>
+              <p>Para formular questões, o Metis recebe o texto completo, o foco das perguntas, as competências atribuídas e a evidência esperada. No exemplo das gravuras, a compreensão do texto manda construir a pista da faixa clara. A compreensão da pergunta manda alterar essa condição e pedir uma previsão justificada. Na proposta docente, a prévia é revisada antes da publicação à turma.</p>
+              <p class="lm-ai-reference"><a href="?presentation=demo&amp;screen=teacher-workspace&amp;part=pedagogy-activity-builder">Abrir editor demonstrativo de atividades</a></p>
+            </div>
+            <figure class="lm-ai-diagram" data-mermaid>
+              <figcaption>Geração de texto e questões</figcaption>
+              <div class="lm-ai-diagram-canvas" data-diagram-output></div>
+              <ol class="lm-ai-diagram-fallback"><li>Enviar enunciado, compreensão do texto e contexto ao Metis.</li><li>Escrever e revisar as partes do texto-base.</li><li>Enviar texto completo, foco da pergunta e evidência esperada.</li><li>Gerar perguntas e compor a prévia da atividade.</li></ol>
+              <script type="text/plain" data-diagram-source>
+flowchart TB
+  accTitle: Geração de texto e questões com Metis
+  accDescr: O Metis escreve e revisa o texto em etapas. A geração das perguntas usa o texto completo e os critérios.
+  A["Enunciado BNCC e compreensão do texto"] --> B["Metis escreve e revisa cada parte"]
+  B --> C["Texto-base completo"]
+  D["Foco da pergunta e evidência esperada"] --> E["Metis gera as questões"]
+  C --> E
+  E --> F["Prévia para revisão docente"]
+  classDef model fill:#e3f6f2,stroke:#15846f,color:#102943
+  class B,E model
+              </script>
+            </figure>
+          </section>
+
+          <section class="lm-ai-study" aria-labelledby="llm-evidence-title">
+            <div class="lm-ai-study-copy">
+              <h3 id="llm-evidence-title">Como a resposta orienta a devolutiva</h3>
+              <p>Na avaliação do Laboratório, o Metis recebe o texto, as perguntas, as respostas e as compreensões específicas das habilidades, junto aos critérios de avaliação. A leitura proposta liga um trecho concreto ao critério e identifica o que ainda falta. Se o estudante prevê perda de destaque e omite a função da faixa, a devolutiva pede que relacione contorno e fundo.</p>
+              <p>No desenho docente, o professor confere se o trecho sustenta a interpretação, pode corrigi-la e decide o próximo passo. Evidências recolhidas em outras situações ajudam a orientar progressão. Se faltou uma pista no próprio texto ou a pergunta ficou aberta demais, a intervenção pode ser revisar o recurso ou o enunciado.</p>
+              <p class="lm-ai-reference"><a href="?presentation=demo&amp;screen=teacher-workspace&amp;part=pedagogy-evidence-review">Abrir revisão demonstrativa de evidências</a></p>
+            </div>
+            <figure class="lm-ai-diagram" data-mermaid>
+              <figcaption>Da resposta à decisão pedagógica</figcaption>
+              <div class="lm-ai-diagram-canvas" data-diagram-output></div>
+              <ol class="lm-ai-diagram-fallback"><li>Reunir resposta, pergunta, critérios e compreensões.</li><li>Relacionar um trecho observável ao critério.</li><li>Revisar a interpretação proposta.</li><li>Orientar o estudante ou ajustar a atividade.</li></ol>
+              <script type="text/plain" data-diagram-source>
+flowchart TB
+  accTitle: Avaliação e revisão da evidência
+  accDescr: O Metis propõe uma leitura por critério, que o professor revisa para orientar o estudante ou ajustar a atividade.
+  A["Resposta, pergunta e critérios"] --> B["Metis propõe evidência e lacuna"]
+  B --> C["Professor confere o trecho e o critério"]
+  C --> D["Orientar o estudante"]
+  C --> E["Ajustar texto ou pergunta"]
+  classDef model fill:#e3f6f2,stroke:#15846f,color:#102943
+  class B model
+              </script>
+            </figure>
+          </section>
+        </div>
+      </section>
+
       <section id="recursos" class="lm-intro-section lm-intro-section-tinted" aria-labelledby="recursos-title">
         <div class="lm-intro-width lm-intro-essay">
           <h2 id="recursos-title">O que são os recursos Lumira</h2>

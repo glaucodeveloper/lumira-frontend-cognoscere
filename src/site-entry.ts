@@ -6,4 +6,6 @@ if (opensDemo || presentation === 'application') {
   document.getElementById('presentation')!.hidden = true;
   document.getElementById('app')!.hidden = false;
   void import('./componenting-demo-lab');
+} else {
+  void import('./presentation-diagrams').catch(error => console.error('Diagramas Lumira indisponíveis.', error));
 }
