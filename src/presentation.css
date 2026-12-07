@@ -289,22 +289,9 @@
 .lm-structure-overview .lm-intro-essay p { max-width: 47ch; }
 .lm-structure-overview .lm-diagram { min-width: 0; margin: 0; }
 .lm-structure-details, .lm-action-layout { max-width: 1280px; }
-.lm-structure-details { margin-top: clamp(30px, 5vw, 65px); }
-.lm-action-layout li > div, .lm-action-layout > p { max-width: 72ch; }
-.lm-action-layout .lm-intro-actions li {
-  display: grid;
-  grid-template-columns: minmax(0, .76fr) minmax(0, 1.24fr);
-  gap: clamp(16px, 5vw, 75px);
-  padding-block: 23px;
-  margin-bottom: 0;
-}
-.lm-action-layout .lm-intro-actions h3 {
-  margin: 0;
-  font: 510 clamp(24px, 2.8vw, 37px)/1.15 var(--intro-display);
-}
+.lm-action-layout > p { max-width: 72ch; }
 @media (max-width: 760px) {
-  .lm-structure-overview, .lm-action-layout .lm-intro-actions li { grid-template-columns: 1fr; }
-  .lm-action-layout .lm-intro-actions li { gap: 9px; }
+  .lm-structure-overview { grid-template-columns: 1fr; }
 }
 
 #estrutura { padding-bottom: 0; }
@@ -339,4 +326,37 @@
 @media (max-width: 760px) {
   .lm-prototype-band { min-height: auto; padding-block: 32px; }
   .lm-prototype-band-layout { grid-template-columns: 1fr; gap: 15px; }
+}
+
+.lm-resource-band, #acoes .lm-action-bands > li {
+  display: grid;
+  align-content: center;
+  min-height: 65vh;
+  padding-block: clamp(45px, 6vh, 72px);
+}
+.lm-resource-layout { padding-block: 0; }
+.lm-resource-layout h3 { font: 750 clamp(25px, 3.15vw, 42px)/1.13 var(--intro-ui); }
+.lm-resource-copy p + p { margin-top: 16px; }
+#acoes { padding-bottom: 0; }
+#acoes .lm-action-bands { margin-block: clamp(30px, 5vw, 66px) 0; }
+#acoes .lm-action-bands > li { margin: 0; background: var(--lm-surface-recessed); }
+#acoes .lm-action-bands > li:nth-child(even) { background: var(--lm-surface); }
+.lm-action-band-layout {
+  display: grid;
+  grid-template-columns: minmax(0, .76fr) minmax(0, 1.24fr);
+  gap: clamp(20px, 5vw, 75px);
+  align-items: start;
+}
+.lm-action-band-layout h3 {
+  margin: 0;
+  font: 750 clamp(25px, 3.15vw, 42px)/1.13 var(--intro-ui);
+  letter-spacing: -.035em;
+}
+.lm-action-band-layout > div { max-width: 70ch; }
+.lm-action-band-layout p { color: #40566a; margin-bottom: 15px; }
+.lm-action-band-layout p:last-child { margin-bottom: 0; }
+.lm-action-close { padding-block: clamp(33px, 5vw, 60px); }
+@media (max-width: 760px) {
+  .lm-resource-band, #acoes .lm-action-bands > li { min-height: auto; padding-block: 34px; }
+  .lm-action-band-layout { grid-template-columns: 1fr; gap: 15px; }
 }
