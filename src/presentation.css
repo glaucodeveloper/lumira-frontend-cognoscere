@@ -29,6 +29,13 @@
 .lm-intro-essay h3 { margin: 30px 0 10px; font-size: 22px; }
 .lm-intro-essay p { margin-bottom: 16px; color: #40566a; font-size: 17px; line-height: 1.7; }
 .lm-intro-essay a { color: var(--lm-brand); text-decoration: underline; text-underline-offset: 4px; }
+.lm-intro-elements { margin: 18px 0 22px; }
+.lm-intro-elements dt { border-top: 1px solid var(--lm-outline); padding-top: 12px; font-weight: 750; }
+.lm-intro-elements dd { margin: 5px 0 14px; }
+.lm-intro-elements dd, .lm-intro-actions li { color: #40566a; font-size: 17px; line-height: 1.7; }
+.lm-intro-actions { padding-inline-start: 1.5em; }
+.lm-intro-actions li { padding-inline-start: .3em; margin-bottom: 13px; }
+.lm-intro-actions strong { color: var(--lm-ink-strong); }
 .lm-intro-demo-links { display: flex; flex-wrap: wrap; gap: 8px 24px; list-style: none; margin: 22px 0 16px; padding: 0; }
 .lm-intro-demo-links a { display: inline-block; font-weight: 700; padding-block: 7px; }
 .lm-intro-footer { min-height: 77px; display: flex; align-items: center; justify-content: space-between; gap: 16px; }

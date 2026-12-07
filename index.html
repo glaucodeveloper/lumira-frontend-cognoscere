@@ -41,14 +41,36 @@
           <p>O percurso começa no planejamento. O professor explicita o que deseja observar e escolhe uma situação em que essa ação faça sentido. Na atividade, o estudante registra uma resposta ou produção. A leitura desse registro depende do contexto da tarefa e do critério empregado. Essa relação permite discutir o que a resposta demonstra, onde está a lacuna e qual orientação ajuda a avançar.</p>
           <p>Em uma atividade de artes visuais, por exemplo, duas gravuras oferecem pistas sobre como uma figura se destaca do fundo. Uma pergunta pode pedir que o estudante antecipe o que aconteceria se uma faixa clara fosse escurecida. Se ele prevê que a figura perderá destaque, a devolutiva pode pedir que explique como a faixa separava o contorno do fundo. A intervenção retoma o raciocínio registrado e aponta a relação que ainda precisa ser desenvolvida.</p>
 
-          <h3>Escopo do protótipo</h3>
-          <p>A demonstração usa dados fictícios para apresentar as telas e suas interações. O espaço docente mostra o planejamento e o acompanhamento de projetos. A atividade do estudante exemplifica o registro de respostas. A comunidade apresenta como experiências e produções podem circular entre participantes. O protótipo permite examinar como esses espaços se relacionam. A eficácia pedagógica exigiria avaliação em contexto real de ensino.</p>
+          <h3>Elementos do desenvolvimento atual</h3>
+          <p>O protótipo reúne os elementos abaixo em telas navegáveis, com dados fictícios. As interações permitem examinar como essas partes se relacionam. A eficácia pedagógica exigiria avaliação em contexto real de ensino.</p>
+          <dl class="lm-intro-elements">
+            <dt>Objetivo e planejamento docente</dt>
+            <dd>O professor relaciona competências, observações da turma e propostas de atividade. Projetos organizam objetivos e marcos de trabalho. O planejamento fornece o contexto para interpretar o que o estudante produz.</dd>
+            <dt>Atividade e registro da resposta</dt>
+            <dd>A área do estudante reúne o enunciado e os campos de resposta. Dependendo da proposta, a interação permite escrever, selecionar ou associar respostas. O registro ganha sentido pela pergunta que o originou. É essa ligação que permite retomar a justificativa depois do envio.</dd>
+            <dt>Critério e devolutiva</dt>
+            <dd>O critério define o que observar na produção. A devolutiva liga uma evidência da resposta a uma orientação para avançar. Na atividade das gravuras, o critério é a relação entre faixa e contorno. O estudante que já previu o efeito recebe uma pergunta sobre a justificativa que ainda precisa desenvolver.</dd>
+            <dt>Perfil, projeto e comunidade</dt>
+            <dd>Os perfis contextualizam autoria e participação. Na comunidade, publicações, projetos e calendário dão visibilidade às experiências compartilhadas. O espaço da atividade guarda a resposta no seu contexto pedagógico, enquanto a publicação apresenta a produção escolhida para circular.</dd>
+            <dt>Laboratório de apresentação</dt>
+            <dd>A navegação por tela e por parte, os dados de exemplo e os controles de estado permitem inspecionar a proposta. O laboratório mostra como uma mesma parte aparece pronta, vazia, com erro ou com acesso restrito. Esses estados ajudam a discutir o comportamento esperado em cada situação.</dd>
+          </dl>
           <ul class="lm-intro-demo-links" aria-label="Telas da demonstração">
             <li><a href="?presentation=demo&amp;screen=teacher-workspace">Ver espaço do professor <span aria-hidden="true">↗</span></a></li>
             <li><a href="?presentation=demo&amp;screen=student-activity">Ver atividade do estudante <span aria-hidden="true">↗</span></a></li>
             <li><a href="?presentation=demo&amp;screen=community">Ver comunidade <span aria-hidden="true">↗</span></a></li>
           </ul>
           <p><a href="https://github.com/glaucodeveloper/lumira-frontend-cognoscere/blob/main/docs/APRESENTACAO_PUBLICA.md">Roteiro das telas e interações do projeto</a></p>
+
+          <h3>Próximas ações e indicações de design</h3>
+          <p>As ações abaixo propõem como avançar a partir do que o protótipo já apresenta. Cada indicação de design responde a uma dificuldade observável no percurso.</p>
+          <ol class="lm-intro-actions">
+            <li><strong>Percorrer uma atividade completa.</strong> Selecionar uma competência, formular uma tarefa, registrar uma resposta parcial e produzir a devolutiva. <strong>Indicação de design.</strong> Manter o objetivo, a proposta e o estado da resposta identificáveis nas mudanças de tela. Verificar se professor e estudante conseguem retomar o ponto em que pararam.</li>
+            <li><strong>Revisar a leitura das evidências.</strong> Comparar respostas completas e parciais usando o mesmo critério. <strong>Indicação de design.</strong> Aproximar o trecho da resposta, o critério aplicado e a orientação na mesma vista. Dar destaque ao próximo passo e verificar se o estudante consegue dizer o que precisa desenvolver.</li>
+            <li><strong>Testar a passagem do espaço pedagógico para a comunidade.</strong> Selecionar uma produção, conferir o público e revisar a prévia antes de compartilhar. <strong>Indicação de design.</strong> Exibir a visibilidade junto à ação de publicação e mostrar quais informações serão incluídas na postagem.</li>
+            <li><strong>Revisar os estados que interrompem o percurso.</strong> Exercitar ausência de conteúdo, falha e acesso restrito no laboratório. <strong>Indicação de design.</strong> Explicar o estado no ponto em que ele ocorre e apresentar uma ação compatível, como tentar novamente ou voltar à atividade.</li>
+          </ol>
+          <p>A prioridade é testar uma atividade de ponta a ponta. Se a devolutiva perder a ligação com o objetivo ou com a resposta, o próximo ciclo de design começa na passagem em que essa ligação se perdeu.</p>
         </article>
       </section>
     </main>
